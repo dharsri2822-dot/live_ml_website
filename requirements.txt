@@ -2,3 +2,6 @@ streamlit
 torch
 torchvision
 pillow
+scikit-learn
+xgboost
+pandas
